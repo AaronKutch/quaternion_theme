@@ -16,6 +16,11 @@
                 "label": "Quaternion",
                 "uiTheme": "vs-dark",
                 "path": "./themes/Quaternion-color-theme.json"
+            },
+            {
+              "label": "Quaternion Light",
+              "uiTheme": "vs",
+              "path": "./themes/Quaternion-Light-color-theme.json"
             }
         ]
     },
