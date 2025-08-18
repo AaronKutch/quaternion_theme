@@ -1,176 +1,230 @@
 {
 	"name": "Quaternion Light",
 	"colors": {
-		"editor.background": "#f5f5f5",
-		"editor.foreground": "#333333",
-        "list.activeSelectionIconForeground": "#fff"
+		"editor.background": "#d0b890",
+		"editor.foreground": "#000",
+        "list.activeSelectionIconForeground": "#c74f53",
+		"activityBarBadge.background": "#c74f53",
+		"statusBar.background": "#d0b890",
+		"statusBar.border": "#fff",
+		"sideBar.background": "#d0b890",
+		"sideBar.foreground": "#000"
 	},
 	"tokenColors": [
 		{
-			"name": "Comments",
+			"name": "Comment",
 			"scope": [
 				"comment",
 				"punctuation.definition.comment"
 			],
 			"settings": {
 				"fontStyle": "italic",
-				"foreground": "#AAAAAA"
-			}
-		},
-		{
-			"name": "Comments: Preprocessor",
-			"scope": "comment.block.preprocessor",
-			"settings": {
-				"fontStyle": "",
-				"foreground": "#AAAAAA"
-			}
-		},
-		{
-			"name": "Comments: Documentation",
-			"scope": [
-				"comment.documentation",
-				"comment.block.documentation"
-			],
-			"settings": {
-				"foreground": "#448C27"
-			}
-		},
-		{
-			"name": "Invalid - Illegal",
-			"scope": "invalid.illegal",
-			"settings": {
-				"foreground": "#660000"
-			}
-		},
-		{
-			"name": "Operators",
-			"scope": "keyword.operator",
-			"settings": {
-				"foreground": "#777777"
-			}
-		},
-		{
-			"name": "Keywords",
-			"scope": [
-				"keyword",
-				"storage"
-			],
-			"settings": {
-				"foreground": "#4B83CD"
-			}
-		},
-		{
-			"name": "Types",
-			"scope": [
-				"storage.type",
-				"support.type"
-			],
-			"settings": {
-				"foreground": "#7A3E9D"
-			}
-		},
-		{
-			"name": "Language Constants",
-			"scope": [
-				"constant.language",
-				"support.constant",
-				"variable.language"
-			],
-			"settings": {
-				"foreground": "#AB6526"
+				"foreground": "#444444"
 			}
 		},
 		{
 			"name": "Variables",
 			"scope": [
 				"variable",
-				"support.variable"
+				"string constant.other.placeholder"
 			],
 			"settings": {
-				"foreground": "#7A3E9D"
+				"foreground": "#000"
 			}
 		},
 		{
-			"name": "Functions",
+			"name": "Colors",
+			"scope": [
+				"constant.other.color"
+			],
+			"settings": {
+				"foreground": "#000"
+			}
+		},
+		{
+			"name": "Invalid",
+			"scope": [
+				"invalid",
+				"invalid.illegal"
+			],
+			"settings": {
+				"foreground": "#000"
+			}
+		},
+		{
+			"name": "Keyword, Storage", // deals with non-string punctuation at least on Rust
+			"scope": [
+				"keyword",
+			],
+			"settings": {
+				"foreground": "#765d02"
+			}
+		},
+		{
+			"name": "Storage type",
+			"scope": [
+				"storage.type",
+			],
+			"settings": {
+				"foreground": "#0e1369"
+			}
+		},
+		{
+			"name": "Storage modifier",
+			"scope": [
+				"storage.modifier"
+			],
+			"settings": {
+				"foreground": "#0e1369"
+			}
+		},
+		{
+			"name": "Operator, Misc (not including string punctuation stuff)",
+			"scope": [
+				"keyword.control",
+				"constant.other.color",
+				"meta.tag",
+				"keyword.other.template",
+				"keyword.other.substitution"
+			],
+			"settings": {
+				"foreground": "#0e1369"
+			}
+		},
+		{
+			"name": "Operator, Misc (only including string punctuation",
+			"scope": [
+				"punctuation",
+				"punctuation.definition.tag",
+				"punctuation.separator.inheritance.php",
+				"punctuation.definition.tag.html",
+				"punctuation.definition.tag.begin.html",
+				"punctuation.definition.tag.end.html",
+				"punctuation.section.embedded",
+			],
+			"settings": {
+				"foreground": "#0b5300"
+			}
+		},
+		{
+			"name": "Tag",
+			"scope": [
+				"entity.name.tag",
+				"meta.tag.sgml",
+				"markup.deleted.git_gutter"
+			],
+			"settings": {
+				"foreground": "#83001B"
+			}
+		},
+		{
+			"name": "Function, Special Method",
 			"scope": [
 				"entity.name.function",
-				"support.function"
+				"meta.function-call",
+				"variable.function",
+				"support.function",
+				"keyword.other.special-method"
 			],
 			"settings": {
-				"fontStyle": "bold",
-				"foreground": "#AA3731"
+				"foreground": "#83001B"
 			}
 		},
 		{
-			"name": "Classes",
+			"name": "Block Level Variables",
 			"scope": [
-				"entity.name.type",
-				"entity.other.inherited-class",
-				"support.class"
+				"meta.block variable.other"
 			],
 			"settings": {
-				"fontStyle": "bold",
-				"foreground": "#7A3E9D"
+				"foreground": "#000"
 			}
 		},
 		{
-			"name": "Exceptions",
-			"scope": "entity.name.exception",
+			"name": "Other Variable, String Link", // ?
+			"scope": [
+				"support.other.variable",
+				"string.other.link"
+			],
 			"settings": {
-				"foreground": "#660000"
+				"foreground": "#83001B"
 			}
 		},
 		{
-			"name": "Sections",
-			"scope": "entity.name.section",
-			"settings": {
-				"fontStyle": "bold"
-			}
-		},
-		{
-			"name": "Numbers, Characters",
+			"name": "Number, Constant, Function Argument, Tag Attribute, Embedded (not including secondary keywords)",
 			"scope": [
 				"constant.numeric",
+				"constant.language",
+				"support.constant",
 				"constant.character",
-				"constant"
+				"constant.escape"
 			],
 			"settings": {
-				"foreground": "#AB6526"
+				"foreground": "#0b5300"
 			}
 		},
 		{
-			"name": "Strings",
-			"scope": "string",
+			"name": "Number, Constant, Function Argument, Tag Attribute, Embedded (only including secondary keywords)",
+			"scope": [
+				"variable.parameter",
+				"keyword.other.unit",
+				"keyword.other"
+			],
 			"settings": {
-				"foreground": "#448C27"
+				"foreground": "#0e1369"
 			}
 		},
 		{
-			"name": "Strings: Escape Sequences",
-			"scope": "constant.character.escape",
+			"name": "String, Symbols, Inherited Class, Markup Heading",
+			"scope": [
+				"string",
+				"constant.other.symbol",
+				"constant.other.key",
+				"entity.other.inherited-class",
+				"markup.heading",
+				"markup.inserted.git_gutter",
+				"meta.group.braces.curly constant.other.object.key.js string.unquoted.label.js"
+			],
 			"settings": {
-				"foreground": "#777777"
+				"foreground": "#01664e"
 			}
 		},
 		{
-			"name": "Strings: Regular Expressions",
-			"scope": "string.regexp",
+			"name": "Language methods", // (Rust `self`)
+			"scope": [
+				"variable.language"
+			],
 			"settings": {
-				"foreground": "#4B83CD"
+				"fontStyle": "italic",
+				"foreground": "#6500B4"
 			}
 		},
 		{
-			"name": "Strings: Symbols",
-			"scope": "constant.other.symbol",
+			"name": "entity.name.method.js",
+			"scope": [
+				"entity.name.method.js"
+			],
 			"settings": {
-				"foreground": "#AB6526"
+				"fontStyle": "italic",
+				"foreground": "#83001B"
 			}
 		},
 		{
-			"name": "Punctuation",
-			"scope": "punctuation",
+			"name": "meta.method.js",
+			"scope": [
+				"meta.class-method.js entity.name.function.js",
+				"variable.function.constructor"
+			],
 			"settings": {
-				"foreground": "#777777"
+				"foreground": "#83001B"
+			}
+		},
+		{
+			"name": "Escape Characters",
+			"scope": [
+				"constant.character.escape"
+			],
+			"settings": {
+				"foreground": "#0b5300"
 			}
 		},
 		{
@@ -314,14 +368,14 @@
 				"markup.raw"
 			],
 			"settings": {
-				"foreground": "#777777"
+				"foreground": "#444444"
 			}
 		},
 		{
 			"name": "Markup: Prompt",
 			"scope": "markup.prompt",
 			"settings": {
-				"foreground": "#777777"
+				"foreground": "#444444"
 			}
 		},
 		{
