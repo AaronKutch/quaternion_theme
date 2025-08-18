@@ -76,3 +76,20 @@ Important colors used:
 #ff2adc (66, 96, -32) magenta: other
 #a35bff (66, 96, -128) purple: other
 ```
+
+# For Light variation
+
+The extra entries are for rust-analyzer
+```
+    "workbench.colorCustomizations": {
+        "editorBracketHighlight.foreground1": "#765D02",
+        "editorBracketHighlight.foreground2": "#83001B",
+        "editorBracketHighlight.foreground3": "#81006E",
+        "editorBracketHighlight.foreground4": "#6500B4",
+        "editorBracketHighlight.foreground5": "#0E1369",
+        "editorBracketHighlight.foreground6": "#01664E",
+        "editorBracketHighlight.unexpectedBracket.foreground": "#f0f",
+        "editorInlayHint.background": "#d0b890",
+        "editorInlayHint.foreground": "#777"
+    },
+```

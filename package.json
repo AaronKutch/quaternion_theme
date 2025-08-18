@@ -3,7 +3,7 @@
     "name": "quaternion",
     "displayName": "Quaternion",
     "description": "Dark color theme with CIELAB color choices",
-    "version": "0.1.3",
+    "version": "0.2.0",
     "engines": {
         "vscode": "^1.100.0"
     },
