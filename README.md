@@ -89,7 +89,6 @@ The extra entries are for rust-analyzer
         "editorBracketHighlight.foreground5": "#0E1369",
         "editorBracketHighlight.foreground6": "#01664E",
         "editorBracketHighlight.unexpectedBracket.foreground": "#f0f",
-        "editorInlayHint.background": "#d0b890",
         "editorInlayHint.foreground": "#777"
     },
 ```
