@@ -80,6 +80,16 @@
 			}
 		},
 		{
+			"name": "Builtin types",
+			"scope": [
+				"storage.type.numeric",
+				"storage.type.primitive"
+			],
+			"settings": {
+				"foreground": "#00cb9d"
+			}
+		},
+		{
 			"name": "Operator, Misc (not including string punctuation stuff)",
 			"scope": [
 				"keyword.control",
