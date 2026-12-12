@@ -4,6 +4,7 @@
     "displayName": "Quaternion",
     "description": "Dark color theme with CIELAB color choices",
     "version": "0.2.0",
+    "license": "MIT OR Apache-2.0",
     "engines": {
         "vscode": "^1.100.0"
     },
