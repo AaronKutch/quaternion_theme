@@ -19,7 +19,7 @@
             },
             {
               "id": "Quaternion Light",
-              "label": "Quaternion (light)",
+              "label": "Quaternion (experimental inverse)",
               "uiTheme": "vs",
               "path": "./themes/Quaternion-Light-color-theme.json"
             }

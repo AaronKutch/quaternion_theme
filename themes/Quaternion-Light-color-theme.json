@@ -1,5 +1,5 @@
 {
-	"name": "Quaternion (light)",
+	"name": "Quaternion (experimental inverse)",
 	"colors": {
 		"editor.background": "#d0b890",
 		"editor.foreground": "#000",
