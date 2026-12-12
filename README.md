@@ -57,6 +57,15 @@ and these other settings for settings.json:
     //"editor.autoClosingComments": "never",
     //"editor.autoClosingQuotes": "never",
 
+    // uncomment if you don't use the glyph margin ever
+    //"editor.glyphMargin": false,
+    // and these others depending on what you want
+    //"coverage-gutters.showLineCoverage": true,
+    //"coverage-gutters.showRulerCoverage": true,
+    //"git.enableSmartCommit": true,
+    //"extensions.ignoreRecommendations": true,
+    //"workbench.secondarySideBar.defaultVisibility": "hidden"
+
     // Important for rust-analyzer to not conflict with your manual builds
     "rust-analyzer.cargo.targetDir": true,
 ```
@@ -77,7 +86,7 @@ Important colors used:
 #a35bff (66, 96, -128) purple: other
 ```
 
-# For Light variation
+# For experimental inverse variation
 
 The extra entries are for rust-analyzer
 ```
