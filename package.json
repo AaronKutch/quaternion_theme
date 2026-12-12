@@ -18,7 +18,8 @@
                 "path": "./themes/Quaternion-color-theme.json"
             },
             {
-              "label": "Quaternion Light",
+              "id": "Quaternion Light",
+              "label": "Quaternion (light)",
               "uiTheme": "vs",
               "path": "./themes/Quaternion-Light-color-theme.json"
             }
